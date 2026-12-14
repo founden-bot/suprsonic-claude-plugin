@@ -1,0 +1,22 @@
+{
+  "name": "suprsonic",
+  "version": "1.0.0",
+  "description": "26 live web search, Markdown scraping, screenshots, company and email enrichment, transcription, speech and image tools over Suprsonic's hosted MCP server.",
+  "author": {
+    "name": "Suprsonic",
+    "email": "support@suprsonic.ai"
+  },
+  "homepage": "https://suprsonic.ai/integrations/claude-code",
+  "repository": "https://github.com/founden-bot/suprsonic-claude-plugin",
+  "privacyPolicyUrl": "https://suprsonic.ai/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "web-search",
+    "scraping",
+    "enrichment",
+    "transcription",
+    "suprsonic"
+  ]
+}

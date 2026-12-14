@@ -1,0 +1,35 @@
+{
+  "name": "suprsonic",
+  "owner": {
+    "name": "Suprsonic",
+    "email": "support@suprsonic.ai"
+  },
+  "metadata": {
+    "description": "Official Suprsonic plugin marketplace for Claude Code: hosted MCP server with 26 web search, scraping, enrichment, voice and image tools on one prepaid API key.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "suprsonic",
+      "source": "./plugins/suprsonic",
+      "description": "26 live web search, Markdown scraping, screenshots, company and email enrichment, transcription, speech and image tools over Suprsonic's hosted MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Suprsonic",
+        "email": "support@suprsonic.ai"
+      },
+      "homepage": "https://suprsonic.ai/integrations/claude-code",
+      "repository": "https://github.com/founden-bot/suprsonic-claude-plugin",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "web-search",
+        "scraping",
+        "enrichment",
+        "transcription",
+        "suprsonic"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
