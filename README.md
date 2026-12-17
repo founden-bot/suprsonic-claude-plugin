@@ -56,11 +56,13 @@ Full tool list and prices: [suprsonic.ai/llms.txt](https://suprsonic.ai/llms.txt
 
 A call is charged only when it succeeds, from credits you buy once: no subscription, and credits never expire. After the 25 free credits:
 
+- [Starter Pack, $9](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=claude-plugin&utm_medium=readme): 500 non-expiring credits.
+- [Starter Balance, $25](https://suprsonic.ai/get-api-key?buy_pack=balance_25&utm_source=claude-plugin&utm_medium=readme): pay-per-1,000 volume pricing (e.g. $3/1k web search, $6/1k email verification).
 - [Pro Pack, $99](https://suprsonic.ai/get-api-key?buy_pack=pro_99&utm_source=claude-plugin&utm_medium=readme): 9,000 credits.
 - [Growth Pack, $250](https://suprsonic.ai/get-api-key?buy_pack=volume_250&utm_source=claude-plugin&utm_medium=readme): 23,000 credits.
 - Or a prepaid dollar balance that pays each call at its per-1,000 price ([$100](https://suprsonic.ai/get-api-key?buy_pack=balance_100&utm_source=claude-plugin&utm_medium=readme), [$250](https://suprsonic.ai/get-api-key?buy_pack=balance_250&utm_source=claude-plugin&utm_medium=readme), [$500](https://suprsonic.ai/get-api-key?buy_pack=balance_500&utm_source=claude-plugin&utm_medium=readme)).
 
-Every pack and price: [suprsonic.ai/plans](https://suprsonic.ai/plans?utm_source=claude-plugin&utm_medium=readme).
+Every pack and price: [suprsonic.ai/plans](https://suprsonic.ai/plans?utm_source=claude-plugin&utm_medium=readme). Prefer zero signup and zero API keys? Call all 26 capabilities per request over HTTP 402 (x402 USDC on Base and Stripe MPP) at [suprsonic.ai/pay-per-call](https://suprsonic.ai/pay-per-call).
 
 ## Support
 
