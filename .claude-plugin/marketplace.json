@@ -5,14 +5,14 @@
     "email": "support@suprsonic.ai"
   },
   "metadata": {
-    "description": "Official Suprsonic plugin marketplace for Claude Code: hosted MCP server with 26 web search, scraping, enrichment, voice and image tools on one prepaid API key.",
+    "description": "Official Suprsonic plugin marketplace for Claude Code: 26 hosted MCP tools (Google SERP & Maps, anti-bot scraping, video download, transcription, B2B enrichment, PDF OCR, voice, images) via $9 Starter Pack (500 cr) or keyless x402/MPP.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "suprsonic",
       "source": "./plugins/suprsonic",
-      "description": "26 live web search, Markdown scraping, screenshots, company and email enrichment, transcription, speech and image tools over Suprsonic's hosted MCP server.",
+      "description": "26 live web search, Google Maps, Markdown scraping, video download & subtitles, screenshots, company/email enrichment, transcription, speech, and image tools over Suprsonic's hosted MCP server ($9 Starter Pack or keyless x402/MPP).",
       "version": "1.0.0",
       "author": {
         "name": "Suprsonic",
