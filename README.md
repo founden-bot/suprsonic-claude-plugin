@@ -71,3 +71,9 @@ Email [support@suprsonic.ai](mailto:support@suprsonic.ai) or open an issue in th
 ## License
 
 MIT
+
+### Official Integrations & Agent Protocols
+- **Official Make.com App** (approved and live across all Make zones): search **Suprsonic** in Make's scenario builder ([setup guide](https://suprsonic.ai/integrations/make)).
+- **Remote MCP Server**: `https://suprsonic.ai/v1/mcp` (Official MCP Registry: `ai.suprsonic/mcp`).
+- **A2A v0.3 Agent Endpoint**: `https://suprsonic.ai/a2a` (`/.well-known/agent-card.json`, verified on A2A Registry & Agentry).
+- **26 Keyless HTTP 402 Endpoints**: `$0.01-$0.09/call` via x402 (Base USDC) and Stripe MPP ([catalog](https://suprsonic.ai/pay-per-call) | [x402 v2 Bazaar](https://suprsonic.ai/discovery/resources)).
