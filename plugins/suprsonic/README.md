@@ -54,7 +54,7 @@ Full tool list and prices: [suprsonic.ai/llms.txt](https://suprsonic.ai/llms.txt
 
 ## What it costs
 
-A call is charged only when it succeeds, from credits you buy once: no subscription, and credits never expire. After the 25 free credits:
+A call is charged only when it succeeds, from credits you buy once: no subscription, and they are valid for 12 months. After the 25 free credits:
 
 - [Pro Pack, $99](https://suprsonic.ai/get-api-key?buy_pack=pro_99&utm_source=claude-plugin&utm_medium=readme): 9,000 credits.
 - [Growth Pack, $250](https://suprsonic.ai/get-api-key?buy_pack=volume_250&utm_source=claude-plugin&utm_medium=readme): 23,000 credits.
