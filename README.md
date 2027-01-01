@@ -1,6 +1,6 @@
 # Suprsonic for Claude Code
 
-Give Claude Code live data from the web and media tools through [Suprsonic](https://suprsonic.ai/integrations/claude-code?utm_source=claude-plugin&utm_medium=readme)'s hosted MCP server on one non-expiring API key or one-click OAuth sign-in: Google results, pages read as Markdown, screenshots, researched reports, company details, work emails found and verified, phone checks, tech stack and WHOIS, transcripts, speech and images.
+Give Claude Code live data from the web and media tools through [Suprsonic](https://suprsonic.ai/integrations/claude-code?utm_source=claude-plugin&utm_medium=readme)'s hosted MCP server on one 12-month valid API key or one-click OAuth sign-in: Google results, pages read as Markdown, screenshots, researched reports, company details, work emails found and verified, phone checks, tech stack and WHOIS, transcripts, speech and images.
 
 The plugin adds:
 
